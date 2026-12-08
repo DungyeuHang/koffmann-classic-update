@@ -1,5 +1,6 @@
-version=Koffmann-Classic 2.4.3
+version=Koffmann-Classic 2.4.4
 download_url=https://raw.githubusercontent.com/DungyeuHang/koffmann-classic-update/main/Main.exe
-notes=Cập nhật mới - Koffmann-Classic 2.4.3
--Chỉnh Pano biên dạng mới
--Thêm số lượng tăng cứng khung đứng
+notes=Cập nhật mới - Koffmann-Classic 2.4.4
+1. Fix lỗi không chạy chương trình
+2. Thêm đường chấn ô pano
+3. Thêm ô kính vào hình chiếu đứng
